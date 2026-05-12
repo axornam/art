@@ -1,4 +1,5 @@
-use art::{PrimaryColor, mix};
+use rusty_art::{PrimaryColor, mix};
+
 
 
 fn main() {
