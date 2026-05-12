@@ -1,0 +1,11 @@
+[package]
+name = "rusty_art"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "LOREM IPSUM DOLOR SIT AMET."
+documentation = "https://github.com/axornam/art/tree/docs.md"
+homepage = "https://github.com/axornam/art"
+repository = "https://github.com/axornam/art"
+
+[dependencies]
